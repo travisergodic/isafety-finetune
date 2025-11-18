@@ -1,0 +1,15 @@
+test_size: 0.2
+max_pixels: 213248 # (4096 // 30) * 28 * 28 * 2
+min_pixels: 1000
+seed: 42
+data_source: custom/isafety
+fps: 3
+
+harzard_anno_file: "/home/isafety/data/isafety-bench/label/hazard_mcq_multi.json"
+normal_anno_file: "/home/isafety/data/isafety-bench/label/normal_mcq_multi.json" 
+
+video_dir: /home/isafety/data/isafety-bench
+dataset_dir: /home/isafety/dataset
+
+sample_ratio: 0.10
+data_prefix: isafety
